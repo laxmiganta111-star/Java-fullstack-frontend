@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>program 5</title>
+</head>
+<body>
+    <h2>Grade</h2>
+     Enter Marks:<br>
+    <input type="text" name="marks" id="marks"><br>
+    <button onclick="check()">check</button>
+    <p id="display"></p>
+    <script>
+        function check()
+        {
+            let marks =(document.getElementById("marks").value)
+            if(marks>=90)
+        {
+            document.getElementById("display").innerHTML="A"
+        }
+            elseif(marks>=80)
+            {
+                document.getElementById("display").innerHTML="B"   
+            } 
+            else(marks>=40) 
+            {
+                
+                document.getElementById("display").innerHTML="fail"
+            }       
+        }
+    </script>
+
+    
+</body>
+</html>

@@ -1,0 +1,10 @@
+.box{
+    border: 2px solid blue;
+    padding: 10px;
+    margin: 30px;
+    font-size: 100px;
+    font-family: Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-shadow: black 2px, 3xp, 3px;
+
+
+}

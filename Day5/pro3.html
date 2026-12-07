@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>program 3</title>
+</head>
+<body>
+    <h2>Student Info</h2>
+    <script>
+        const students=[
+         {
+            name:"Lucky",    
+            id:32,
+            branch:"CSM"
+        },
+        { 
+            name:"Madhu",
+            id:42,
+            branch:"CSD"
+        },
+        {
+            name:"sunny",
+            id:67,
+            branch:"CSE"
+        }
+        
+    ]
+    console.log(students)
+    document.write("<h2><b>Name:</b>"+students [2].name +"</h2>")
+    document.write("<h2><b>Name:</b>"+students [2].id +"</h2>")
+    document.write("<h2><b>Name:</b>"+students [2].name +"</h2>")
+    document.write("<h2><b>Name:</b>"+students [2].id +"</h2>")
+    for(let std of students)
+    {
+       document.write("<br></br>")
+       document.write("<br>Name:"+std.name)
+       document.write("<br>id:"+std.id)
+       document.write("<br>branch:"+std.branch)
+    }
+    
+    
+    </script>
+</body>
+</html>

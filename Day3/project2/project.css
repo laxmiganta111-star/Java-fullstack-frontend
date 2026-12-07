@@ -1,0 +1,31 @@
+.card{
+    width: 200px;
+    border: 2px solid black;
+    padding: 10px;
+    transition: 0.6s;
+}
+img{
+    width: 100%;
+}
+h3{
+    background-color: aquamarine;
+    color: goldenrod;
+    font-weight: bold;
+    padding: 10px;
+}
+button{
+    width: 100%;
+    padding: 5p;
+    background-color: blueviolet;
+    text-decoration: none;
+    cursor: pointer;
+    color:aqua;
+}
+.card:hover{
+    transform: scale(1.2);
+}
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}

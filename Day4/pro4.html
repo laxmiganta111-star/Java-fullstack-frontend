@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Program 4</title>
+    <link rel="stylesheet" href="pro4.css"> 
+</head>
+<body>
+    <h2>Calculator</h2>
+    Enter first number:<br>
+    <input type="text" name="fname" id="fname"><br>
+    Enter second number:<br>
+    <input type="text" name="sname"id="sname"><br>
+    <button onclick="add()">Add</button>
+    <button onclick="sub()">Sub</button>
+    <button onclick="mul()">Mul</button>
+    <button onclick="div()">Div</button>
+    <p id="result"></p>
+    <script>
+        function add()
+        {
+            let a=document.getElementById("fname").value
+            let b=document.getElementById("sname").value
+            let c=Number(a)+Number(b)
+            document.getElementById("result").innerHTML="Addition is:"+c;
+
+        }
+        function sub()
+        {
+            let a=document.getElementById("fname").value
+            let b=document.getElementById("sname").value
+            let c=Number(a)-Number(b)
+            document.getElementById("result").innerHTML="Subtraction is:"+c;
+
+        }
+        function mul()
+        {
+            let a=document.getElementById("fname").value
+            let b=document.getElementById("sname").value
+            let c=Number(a)*Number(b)
+            document.getElementById("result").innerHTML="Multiplication is:"+c;
+
+        }
+        function div()
+        {
+            let a=document.getElementById("fname").value
+            let b=document.getElementById("sname").value
+            let c=Number(a)/Number(b)
+            document.getElementById("result").innerHTML="Division is:"+c;
+
+        }
+    </script>
+</body>
+</html>

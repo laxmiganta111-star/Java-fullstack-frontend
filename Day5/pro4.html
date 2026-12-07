@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>program 4</title>
+    <link rel="stylesheet" href="pro4.css">
+</head>
+<body>
+    <div id="product-list"></div>
+
+    <script>
+        fetch('https://fakestoreapi.com/products') // API URL
+        .then(response => response.json())
+        .then(data => {
+            const productList = document.getElementById('product-list');
+
+            data.forEach(product => {
+                productList.innerHTML += `
+                    <div>
+                        <p><strong>ID:</strong> ${product.id}</p>
+                        <h3>${product.title}</h3>
+                        <img src="${product.image}" alt="${product.title}" width="150">
+                        <hr>
+                    </div>
+                `;
+            });
+        })
+        .catch(error => console.error('Error:', error));
+    </script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>program 8</title>
+    <style>
+        .highlight{
+            background: blue;
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+    <h1>JavaSrcipt DOM practice</h1>
+    <div class="container">
+        <h1 id="title">Student Dashbord</h1>
+        <!-- getElemnetById -->
+        <h2 id="message">Welcome Student!</h2>
+        <input type="text" name="studentname" id="studentname">
+        <button onclick="showname()">Show Name </button>
+
+        <hr>
+        <!-- getElementByClassName -->
+        <h2>my subjects</h2>
+        <div class="card">HTMl</div>
+        <div class="card">CSS</div>
+        <div class="card">JavaScript</div>
+        <div class="card">Java</div>
+
+        <hr>
+        <!-- getElementByTagName -->
+         <h2>learning tasks</h2>
+         <ul>
+            <li>learn HTML</li>
+            <li>learn CSS</li>
+            <li>learning JavaScript</li>
+         </ul>
+         <button onclick="counttasks()">countTask</button>
+         <p id="taskResult"></p>
+
+        <button onclick="highlightcards()">highlight subjects</button>
+        <script>
+            function showname(){
+                let name=document.getElementById("studentname").value
+                document.getElementById("message").innerHTML="welcome "+name+" !"
+
+            }
+            function highlightcards(){
+                let card=document.getElementsByClassName("card")
+
+                for(let i=0;card.length;i++){
+                    card[i].classlist.toggle("highlight")
+                }
+            }
+            function counttasks(){
+                let tasks=document.getElementsByTagName("li")
+                document.getElementById("taskResult").innerHTML="Total tasks: "+tasks.length
+            }
+        </script>
+
+    </div>
+    
+</body>
+</html>

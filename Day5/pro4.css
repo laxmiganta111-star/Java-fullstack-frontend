@@ -1,0 +1,54 @@
+body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Grid layout for the container */
+        #product-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Individual product card styling */
+        #product-list > div {
+            background-color: #ffffff;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s;
+        }
+
+        /* Slight lift effect when hovering over a card */
+        #product-list > div:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Product ID badge */
+        #product-list p {
+            color: #666;
+            font-size: 14px;
+            margin-top: 0;
+        }
+
+        /* Product title */
+        #product-list h3 {
+            font-size: 16px;
+            color: #333;
+            height: 40px;
+            overflow: hidden;
+        }
+
+        /* Product image alignment */
+        #product-list img {
+            width: 150px;
+            height: 150px;
+            object-fit: contain;
+            margin-top: 10px;
+        }

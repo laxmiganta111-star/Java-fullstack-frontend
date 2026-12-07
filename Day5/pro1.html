@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>program 1</title>
+</head>
+<body>
+    <h2>General Function</h2>
+    <button onclick="greet()">click me</button>
+    <p id="msg"></p>
+    <p id="message"></p>
+    <script>
+        function greet(){
+            document.getElementById("msg").innerHTML="Hi this is general function called!"
+            document.getElementById("message").innerHTML="Hi this is arrow function called!"
+        }
+        
+        hello()
+        function hello(){
+            console.log("Hello this is General function!")
+
+        }
+        const greeting=()=>{
+            console.log("Hello this is arrow function!")
+        }
+        greeting()
+
+    </script>
+</body>
+</html>

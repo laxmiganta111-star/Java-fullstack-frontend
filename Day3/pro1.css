@@ -1,0 +1,48 @@
+/* Universal selector */
+
+* {
+    margin: 0;
+    font-family:'Courier New', Courier, monospace, Courier, monospaceimpact, Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif
+
+}
+
+/* Elemnet selector     */
+h2{
+    background-color: lightblue;
+    color: green;
+    padding: 10px;
+    text-align: center;
+}
+
+h3{
+    color: solid rgb(83, 42, 165);
+    text-align: center;
+    letter-spacing: 2px;
+}
+
+/* Clas Selector */
+.student {
+    font-size: 25px;;
+    color: solid brown;
+    margin: 10px;
+    border: 1px solid black;
+    padding: 10px;
+    box-shadow: 3px 3px 3px 3px ;
+    background-color: greenyellow;
+}
+
+/* Id selector */
+#shy_person {
+    font-size: 20px;
+    color: solid brown;
+    margin: 10px;
+    border: 1px solid black;
+    padding: 10px;
+    box-shadow: 3px 3px 3px 3px;
+    background-color: greenyellow;
+}
+
+/* Group Selector */
+h2,h3{
+    text-shadow: 2px 2px 5px rgb(47, 255, 203);
+}

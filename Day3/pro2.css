@@ -1,0 +1,29 @@
+.box{
+    background-color:rgb(255, 0, 170);
+    margin: 10px;
+    padding: 10px;
+    color:aqua;
+
+}
+.block{
+    display: block;
+    background-color: aquamarine;
+    color:black;
+    text-shadow: rgb(165, 42, 99) 2px 2px 3px;
+    box-shadow: rgb(128, 0, 126) 2px 2px 3px;
+}
+.inline{
+    display: inline;
+    background-color:lightcoral;
+
+    
+}
+.inline-block{
+    display: inline-block;
+    background-color:blueviolet;
+    width: 100px;
+    height: 100px;
+    }
+.none{
+    display: none;
+}

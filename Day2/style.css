@@ -1,0 +1,19 @@
+h1 {
+            background-color: lightblue;
+            color: green;
+            padding: 10px;
+            border: 4px lightgreen solid;
+        }
+        p {
+            font-style: italic;
+            background-color: lightgreen;
+            color: darkblue;
+            padding: 10px;
+            border: 2px darkblue solid;
+            background-image: url("image.png");
+        }
+    body{
+        background-image: url("image.png");
+        background-size: cover;
+        background-attachment:fixed;
+    }
